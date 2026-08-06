@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fefce8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a16207;stop-opacity:0.3" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="16"/>
+  <circle cx="200" cy="170" r="72" fill="white" opacity="0.9" filter="url(#shadow)"/>
+  <text x="200" y="195" text-anchor="middle" font-size="64" dominant-baseline="central">🥣</text>
+  <text x="200" y="300" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#1f2937">Overnight Oats Jar</text>
+</svg>
